@@ -10,7 +10,8 @@ Structure and development of the Project:
 
 _**Monophone Recognition system**_
 ***
-1) Extract MFCC from the speech training data.
+_1) Extract MFCC from the speech training data._
+
 We use HCopy (HTK Command to extract the MFCCs) which takes a maptable and speech configuration file as input.
 HCopy  is a general-purpose tool for copying and manipulating speech files.
 By specifying an appropriate configuration file, HCOPY is also a speech coding tool,and hence we use it to extract the MFCCs here.
