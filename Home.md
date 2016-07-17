@@ -182,3 +182,6 @@ Following this, we again re-estimate twice with HERest.
 
 The final model files thus generated can be used for the recognition process.
 
+
+**Mixture Splitting**
+***
